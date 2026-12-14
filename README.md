@@ -5,7 +5,7 @@ A two-stage geospatial workflow for annual land surface temperature (LST) analys
 1. **Google Earth Engine** builds annual Landsat 8/9 composites (LST, spectral indices, terrain, land cover).
 2. **Python** (one Jupyter notebook) turns the exported rasters into municipality-level trends, driver models, spatial statistics and map figures.
 
-Study area: Nawalpur District, Bagmati Province, Nepal (eight municipalities plus the Chitwan National Park buffer that lies inside the district).
+Study area: Nawalpur District, Gandaki Province, Nepal (eight municipalities plus the Chitwan National Park buffer that lies inside the district).
 
 > **Status.** This workflow supports a manuscript in preparation. The repository contains the code, plus the small result tables behind the numbers in the manuscript (`results/`). Large input rasters are not included (see *Inputs*).
 
@@ -26,15 +26,15 @@ Study area: Nawalpur District, Bagmati Province, Nepal (eight municipalities plu
 ### Stage 1: Earth Engine
 
 - **Data:** Landsat 8/9 Collection 2 Level-2 (`LANDSAT/LC08/C02/T1_L2`, `LANDSAT/LC09/C02/T1_L2`).
-- **Season window:** 1 March to 27 May of each year. `filterDate` treats the end date as exclusive, so `WINDOW_END_DAY = 28`. The scripts can widen to February–June if a year has no scenes; for 2013–2025 this was never needed.
-- **Scene filter:** scene-level `CLOUD_COVER < 60` (`MAX_SCENE_CLOUD`).
+- **Season window:** 1 March to 27 May of each year (`filterDate` treats the end date as exclusive, so the scripts use 28 May). The export scripts widen to February–June only if a year has no scenes in March–May; the "data source summary" printed by each script shows which window every year used.
+- **Scene filter:** scene-level `CLOUD_COVER < 60`.
 - **Pixel mask:** `QA_PIXEL` cloud, cloud-shadow and snow bits.
 - **Scaling:** optical bands × 0.0000275 − 0.2; thermal band × 0.00341802 + 149.0 (Kelvin), then − 273.15.
 - **LST:** taken from the Collection 2 Level-2 Surface Temperature band (`ST_B10`), not recomputed.
 - **Composite:** per-pixel median, clipped to the district, exported at 30 m in EPSG:32645.
 - **Bands (in this order):** `LST`, `NDVI`, `NDBI`, `MNDWI`, `BSI`, `NDISI`, `UTFVI`.
 
-To run the scripts, replace `ROI_ASSET` at the top of each file with your own FeatureCollection of the Nawalpur District boundary, then start the export tasks in the Earth Engine **Tasks** tab.
+To run the scripts, replace the placeholder `projects/YOUR_PROJECT/assets/Nawalpur` at the top of each file with your own FeatureCollection of the Nawalpur District boundary, then start the export tasks in the Earth Engine **Tasks** tab. `01_preprocessing.js` is a quick-look script (image counts and RGB composites); the exports are in `02a`–`04`.
 
 ### Stage 2: Python notebook
 
@@ -109,7 +109,7 @@ Random seeds are fixed (`random_state=42`; `np.random.seed(42)` before the Moran
 ## Notes and limitations
 
 - The WorldCover layer is a single 2021 snapshot applied to all years. The NLCMS layer is year-matched but has a known change in production batch between 2019 and 2020, so SUHI from NLCMS is reported by batch.
-- With the settings above, each annual composite uses between 6 and 21 scenes (fewest in 2013, most in 2022).
+- Each annual composite is built from a limited number of clear scenes (about 6–11 per year; see the manuscript), so annual values carry sampling uncertainty.
 - LST comes from the USGS Surface Temperature product and is not validated against in-situ measurements in this workflow.
 
 ## Author
