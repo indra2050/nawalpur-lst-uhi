@@ -1,0 +1,12 @@
+Ref,min,max,mean,MK_all,p_all,slope,MK_2013_19,p_1319
+A forest (baseline),5.002,7.62,6.292,no trend,0.161,0.071,no trend,0.368
+B forest+other wooded land,4.936,7.588,6.256,no trend,0.161,0.076,no trend,0.368
+C forest+wooded+grassland,4.893,7.372,6.17,no trend,0.246,0.07,no trend,0.368
+D cropland,0.156,2.277,1.348,no trend,0.2,0.066,no trend,0.368
+"E all vegetated (4,7,10,11)",3.566,5.589,4.721,no trend,0.1,0.098,no trend,0.368
+"F all non-built, non-water",3.447,5.527,4.629,no trend,0.059,0.106,no trend,0.368
+"G rural ring 1-5 km, vegetated",4.129,7.038,5.509,increasing,0.044,0.153,no trend,0.23
+"H rural ring 2-5 km, non-built non-water",4.527,7.655,5.966,no trend,0.1,0.138,no trend,0.23
+"WC all non-built, non-water",3.187,5.568,4.258,no trend,0.583,0.024,no trend,1.0
+WC cropland,-0.212,0.804,0.276,no trend,0.583,0.023,no trend,0.764
+WC tree+grass (baseline),3.947,6.763,5.153,no trend,0.669,0.03,no trend,1.0

@@ -1,0 +1,976 @@
+Year,Ref,Muni,n_built,n_ref,SUHI
+2013,A forest (baseline),District,1769,937044,5.636356353759766
+2013,A forest (baseline),Binayee Tribeni,196,232299,3.8057022094726562
+2013,A forest (baseline),Bulingtar,56,112893,4.028322219848633
+2013,A forest (baseline),Bungdikali,5,69769,-2.351825714111328
+2013,A forest (baseline),Devchuli,272,72943,7.113481521606445
+2013,A forest (baseline),Gaidakot,400,119531,5.952741622924805
+2013,A forest (baseline),Hupsekot,176,140805,7.015316009521484
+2013,A forest (baseline),Kawasoti,550,33435,5.229095458984375
+2013,A forest (baseline),Madhyabindu,114,155369,3.2278289794921875
+2013,B forest+other wooded land,District,1769,950720,5.608943939208984
+2013,B forest+other wooded land,Binayee Tribeni,196,234067,3.784637451171875
+2013,B forest+other wooded land,Bulingtar,56,114928,4.002098083496094
+2013,B forest+other wooded land,Bungdikali,5,71208,-2.381631851196289
+2013,B forest+other wooded land,Devchuli,272,73600,7.0894775390625
+2013,B forest+other wooded land,Gaidakot,400,120471,5.928585052490234
+2013,B forest+other wooded land,Hupsekot,176,143832,6.985298156738281
+2013,B forest+other wooded land,Kawasoti,550,35379,5.157257080078125
+2013,B forest+other wooded land,Madhyabindu,114,157235,3.2075424194335938
+2013,C forest+wooded+grassland,District,1769,965353,5.563194274902344
+2013,C forest+wooded+grassland,Binayee Tribeni,196,237776,3.7304725646972656
+2013,C forest+wooded+grassland,Bulingtar,56,116799,3.961790084838867
+2013,C forest+wooded+grassland,Bungdikali,5,71664,-2.402904510498047
+2013,C forest+wooded+grassland,Devchuli,272,74304,7.082563400268555
+2013,C forest+wooded+grassland,Gaidakot,400,121377,5.897748947143555
+2013,C forest+wooded+grassland,Hupsekot,176,148383,6.9273834228515625
+2013,C forest+wooded+grassland,Kawasoti,550,35965,5.134769439697266
+2013,C forest+wooded+grassland,Madhyabindu,114,159085,3.1783714294433594
+2013,D cropland,District,1769,460386,1.4567489624023438
+2013,D cropland,Binayee Tribeni,196,66096,-1.2330245971679688
+2013,D cropland,Bulingtar,56,43578,0.9050350189208984
+2013,D cropland,Bungdikali,5,28811,-4.809564590454102
+2013,D cropland,Devchuli,272,49822,0.6791038513183594
+2013,D cropland,Gaidakot,400,46678,-0.17773056030273438
+2013,D cropland,Hupsekot,176,59625,3.680755615234375
+2013,D cropland,Kawasoti,550,80762,2.3303070068359375
+2013,D cropland,Madhyabindu,114,85014,0.3768730163574219
+2013,"E all vegetated (4,7,10,11)",District,1769,1425739,4.237178802490234
+2013,"E all vegetated (4,7,10,11)",Binayee Tribeni,196,303872,2.650848388671875
+2013,"E all vegetated (4,7,10,11)",Bulingtar,56,160377,3.1312007904052734
+2013,"E all vegetated (4,7,10,11)",Bungdikali,5,100475,-3.0930099487304688
+2013,"E all vegetated (4,7,10,11)",Devchuli,272,124126,4.5123291015625
+2013,"E all vegetated (4,7,10,11)",Gaidakot,400,168055,4.210258483886719
+2013,"E all vegetated (4,7,10,11)",Hupsekot,176,208008,5.996742248535156
+2013,"E all vegetated (4,7,10,11)",Kawasoti,550,116727,3.19439697265625
+2013,"E all vegetated (4,7,10,11)",Madhyabindu,114,244099,2.2026748657226562
+2013,"F all non-built, non-water",District,1769,1460109,4.109821319580078
+2013,"F all non-built, non-water",Binayee Tribeni,196,316173,2.4808197021484375
+2013,"F all non-built, non-water",Bulingtar,56,161452,3.118379592895508
+2013,"F all non-built, non-water",Bungdikali,5,101131,-3.112882614135742
+2013,"F all non-built, non-water",Devchuli,272,124746,4.492637634277344
+2013,"F all non-built, non-water",Gaidakot,400,170508,4.152425765991211
+2013,"F all non-built, non-water",Hupsekot,176,210412,5.91839599609375
+2013,"F all non-built, non-water",Kawasoti,550,119367,3.089588165283203
+2013,"F all non-built, non-water",Madhyabindu,114,256320,1.9850883483886719
+2013,"G rural ring 1-5 km, vegetated",District,1769,1055624,4.573451995849609
+2013,"G rural ring 1-5 km, vegetated",Binayee Tribeni,196,257731,2.9519729614257812
+2013,"G rural ring 1-5 km, vegetated",Bulingtar,56,122163,3.276508331298828
+2013,"G rural ring 1-5 km, vegetated",Bungdikali,5,57225,-3.0146408081054688
+2013,"G rural ring 1-5 km, vegetated",Devchuli,272,82390,5.252798080444336
+2013,"G rural ring 1-5 km, vegetated",Gaidakot,400,117492,5.387119293212891
+2013,"G rural ring 1-5 km, vegetated",Hupsekot,176,147212,6.176841735839844
+2013,"G rural ring 1-5 km, vegetated",Kawasoti,550,67353,3.8297462463378906
+2013,"G rural ring 1-5 km, vegetated",Madhyabindu,114,204058,2.443981170654297
+2013,"H rural ring 2-5 km, non-built non-water",District,1769,731929,4.958381652832031
+2013,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,196,193570,3.3676910400390625
+2013,"H rural ring 2-5 km, non-built non-water",Bulingtar,56,87126,3.579753875732422
+2013,"H rural ring 2-5 km, non-built non-water",Bungdikali,5,51130,-2.840028762817383
+2013,"H rural ring 2-5 km, non-built non-water",Devchuli,272,53922,6.4595184326171875
+2013,"H rural ring 2-5 km, non-built non-water",Gaidakot,400,66499,6.42274284362793
+2013,"H rural ring 2-5 km, non-built non-water",Hupsekot,176,100623,6.2969970703125
+2013,"H rural ring 2-5 km, non-built non-water",Kawasoti,550,23284,4.089012145996094
+2013,"H rural ring 2-5 km, non-built non-water",Madhyabindu,114,155775,2.5003509521484375
+2013,WC tree+grass (baseline),District,28744,1168106,4.6548919677734375
+2013,WC cropland,District,28744,221398,0.4685554504394531
+2013,"WC all non-built, non-water",District,28744,1432777,3.8729209899902344
+2014,A forest (baseline),District,1922,940728,5.958742141723633
+2014,A forest (baseline),Binayee Tribeni,212,232191,4.078508377075195
+2014,A forest (baseline),Bulingtar,56,113336,3.945432662963867
+2014,A forest (baseline),Bungdikali,5,69492,1.2927513122558594
+2014,A forest (baseline),Devchuli,302,73306,7.425981521606445
+2014,A forest (baseline),Gaidakot,460,119749,5.1669464111328125
+2014,A forest (baseline),Hupsekot,176,142513,7.331623077392578
+2014,A forest (baseline),Kawasoti,580,34221,5.992534637451172
+2014,A forest (baseline),Madhyabindu,131,155920,5.561939239501953
+2014,B forest+other wooded land,District,1922,956109,5.908321380615234
+2014,B forest+other wooded land,Binayee Tribeni,212,234121,4.051298141479492
+2014,B forest+other wooded land,Bulingtar,56,115730,3.874368667602539
+2014,B forest+other wooded land,Bungdikali,5,71376,1.1772003173828125
+2014,B forest+other wooded land,Devchuli,302,73981,7.390193939208984
+2014,B forest+other wooded land,Gaidakot,460,120851,5.128480911254883
+2014,B forest+other wooded land,Hupsekot,176,145829,7.284994125366211
+2014,B forest+other wooded land,Kawasoti,580,36190,5.798992156982422
+2014,B forest+other wooded land,Madhyabindu,131,158031,5.5262908935546875
+2014,C forest+wooded+grassland,District,1922,969788,5.860744476318359
+2014,C forest+wooded+grassland,Binayee Tribeni,212,237764,3.9973316192626953
+2014,C forest+wooded+grassland,Bulingtar,56,117574,3.808452606201172
+2014,C forest+wooded+grassland,Bungdikali,5,71842,1.1520748138427734
+2014,C forest+wooded+grassland,Devchuli,302,74658,7.371707916259766
+2014,C forest+wooded+grassland,Gaidakot,460,121728,5.102216720581055
+2014,C forest+wooded+grassland,Hupsekot,176,150008,7.209815979003906
+2014,C forest+wooded+grassland,Kawasoti,580,36617,5.769304275512695
+2014,C forest+wooded+grassland,Madhyabindu,131,159597,5.490333557128906
+2014,D cropland,District,1922,455851,0.15560531616210938
+2014,D cropland,Binayee Tribeni,212,66009,-1.898468017578125
+2014,D cropland,Bulingtar,56,42821,-1.7845115661621094
+2014,D cropland,Bungdikali,5,28645,-4.399932861328125
+2014,D cropland,Devchuli,302,49505,-0.3895835876464844
+2014,D cropland,Gaidakot,460,46303,-0.8011245727539062
+2014,D cropland,Hupsekot,176,58032,2.664501190185547
+2014,D cropland,Kawasoti,580,80004,0.8258552551269531
+2014,D cropland,Madhyabindu,131,84532,-0.17031097412109375
+2014,"E all vegetated (4,7,10,11)",District,1922,1425639,4.0365142822265625
+2014,"E all vegetated (4,7,10,11)",Binayee Tribeni,212,303773,2.7161903381347656
+2014,"E all vegetated (4,7,10,11)",Bulingtar,56,160395,2.315286636352539
+2014,"E all vegetated (4,7,10,11)",Bungdikali,5,100487,-0.4305877685546875
+2014,"E all vegetated (4,7,10,11)",Devchuli,302,124163,4.2772064208984375
+2014,"E all vegetated (4,7,10,11)",Gaidakot,460,168031,3.475475311279297
+2014,"E all vegetated (4,7,10,11)",Hupsekot,176,208040,5.941921234130859
+2014,"E all vegetated (4,7,10,11)",Kawasoti,580,116621,2.3780136108398438
+2014,"E all vegetated (4,7,10,11)",Madhyabindu,131,244129,3.5302810668945312
+2014,"F all non-built, non-water",District,1922,1460221,3.903911590576172
+2014,"F all non-built, non-water",Binayee Tribeni,212,316072,2.518199920654297
+2014,"F all non-built, non-water",Bulingtar,56,161631,2.2818641662597656
+2014,"F all non-built, non-water",Bungdikali,5,101170,-0.4662055969238281
+2014,"F all non-built, non-water",Devchuli,302,124730,4.259243011474609
+2014,"F all non-built, non-water",Gaidakot,460,170542,3.420501708984375
+2014,"F all non-built, non-water",Hupsekot,176,210412,5.862922668457031
+2014,"F all non-built, non-water",Kawasoti,580,119222,2.279376983642578
+2014,"F all non-built, non-water",Madhyabindu,131,256442,3.248523712158203
+2014,"G rural ring 1-5 km, vegetated",District,1922,1048574,4.4974365234375
+2014,"G rural ring 1-5 km, vegetated",Binayee Tribeni,212,258668,3.1288223266601562
+2014,"G rural ring 1-5 km, vegetated",Bulingtar,56,122170,2.0917606353759766
+2014,"G rural ring 1-5 km, vegetated",Bungdikali,5,57557,-1.3755340576171875
+2014,"G rural ring 1-5 km, vegetated",Devchuli,302,82514,5.589319229125977
+2014,"G rural ring 1-5 km, vegetated",Gaidakot,460,113341,4.753520965576172
+2014,"G rural ring 1-5 km, vegetated",Hupsekot,176,147498,6.049766540527344
+2014,"G rural ring 1-5 km, vegetated",Kawasoti,580,66825,3.377819061279297
+2014,"G rural ring 1-5 km, vegetated",Madhyabindu,131,200001,4.070774078369141
+2014,"H rural ring 2-5 km, non-built non-water",District,1922,717880,5.017873764038086
+2014,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,212,195166,3.6550655364990234
+2014,"H rural ring 2-5 km, non-built non-water",Bulingtar,56,87212,2.334096908569336
+2014,"H rural ring 2-5 km, non-built non-water",Bungdikali,5,51476,-1.1519050598144531
+2014,"H rural ring 2-5 km, non-built non-water",Devchuli,302,54596,6.977655410766602
+2014,"H rural ring 2-5 km, non-built non-water",Gaidakot,460,65279,5.1933746337890625
+2014,"H rural ring 2-5 km, non-built non-water",Hupsekot,176,100907,6.139312744140625
+2014,"H rural ring 2-5 km, non-built non-water",Kawasoti,580,23008,3.8472061157226562
+2014,"H rural ring 2-5 km, non-built non-water",Madhyabindu,131,140236,4.687324523925781
+2014,WC tree+grass (baseline),District,28744,1168106,5.2974395751953125
+2014,WC cropland,District,28744,221399,-0.2118988037109375
+2014,"WC all non-built, non-water",District,28744,1432778,4.284698486328125
+2015,A forest (baseline),District,2106,946855,5.846805572509766
+2015,A forest (baseline),Binayee Tribeni,238,232243,4.40095329284668
+2015,A forest (baseline),Bulingtar,63,115521,2.7467079162597656
+2015,A forest (baseline),Bungdikali,4,69908,2.645975112915039
+2015,A forest (baseline),Devchuli,350,73700,5.714912414550781
+2015,A forest (baseline),Gaidakot,490,120229,5.02332878112793
+2015,A forest (baseline),Hupsekot,186,144137,5.679901123046875
+2015,A forest (baseline),Kawasoti,632,34820,6.712394714355469
+2015,A forest (baseline),Madhyabindu,143,156297,5.028680801391602
+2015,B forest+other wooded land,District,2106,964473,5.809473037719727
+2015,B forest+other wooded land,Binayee Tribeni,238,234627,4.374137878417969
+2015,B forest+other wooded land,Bulingtar,63,118585,2.6950721740722656
+2015,B forest+other wooded land,Bungdikali,4,72259,2.5392913818359375
+2015,B forest+other wooded land,Devchuli,350,74434,5.691150665283203
+2015,B forest+other wooded land,Gaidakot,490,121466,4.99574089050293
+2015,B forest+other wooded land,Hupsekot,186,147648,5.636119842529297
+2015,B forest+other wooded land,Kawasoti,632,36809,6.563505172729492
+2015,B forest+other wooded land,Madhyabindu,143,158645,5.00090217590332
+2015,C forest+wooded+grassland,District,2106,977212,5.77581787109375
+2015,C forest+wooded+grassland,Binayee Tribeni,238,238067,4.324493408203125
+2015,C forest+wooded+grassland,Bulingtar,63,120057,2.6662540435791016
+2015,C forest+wooded+grassland,Bungdikali,4,72704,2.5241222381591797
+2015,C forest+wooded+grassland,Devchuli,350,75137,5.686697006225586
+2015,C forest+wooded+grassland,Gaidakot,490,122304,4.981071472167969
+2015,C forest+wooded+grassland,Hupsekot,186,151670,5.589117050170898
+2015,C forest+wooded+grassland,Kawasoti,632,37219,6.534891128540039
+2015,C forest+wooded+grassland,Madhyabindu,143,160054,4.971973419189453
+2015,D cropland,District,2106,448302,1.5402984619140625
+2015,D cropland,Binayee Tribeni,238,65454,-0.5636787414550781
+2015,D cropland,Bulingtar,63,40357,-0.7049350738525391
+2015,D cropland,Bungdikali,4,27811,-1.4819488525390625
+2015,D cropland,Devchuli,350,49032,1.1856651306152344
+2015,D cropland,Gaidakot,490,45681,0.5645828247070312
+2015,D cropland,Hupsekot,186,56418,2.2924880981445312
+2015,D cropland,Kawasoti,632,79441,2.4016380310058594
+2015,D cropland,Madhyabindu,143,84108,0.98626708984375
+2015,"E all vegetated (4,7,10,11)",District,2106,1425514,4.443813323974609
+2015,"E all vegetated (4,7,10,11)",Binayee Tribeni,238,303521,3.270364761352539
+2015,"E all vegetated (4,7,10,11)",Bulingtar,63,160414,1.8181285858154297
+2015,"E all vegetated (4,7,10,11)",Bungdikali,4,100515,1.415700912475586
+2015,"E all vegetated (4,7,10,11)",Devchuli,350,124169,3.9093246459960938
+2015,"E all vegetated (4,7,10,11)",Gaidakot,490,167985,3.7800731658935547
+2015,"E all vegetated (4,7,10,11)",Hupsekot,186,208088,4.695316314697266
+2015,"E all vegetated (4,7,10,11)",Kawasoti,632,116660,3.7202987670898438
+2015,"E all vegetated (4,7,10,11)",Madhyabindu,143,244162,3.5989933013916016
+2015,"F all non-built, non-water",District,2106,1459454,4.306905746459961
+2015,"F all non-built, non-water",Binayee Tribeni,238,315830,3.064249038696289
+2015,"F all non-built, non-water",Bulingtar,63,161546,1.7919902801513672
+2015,"F all non-built, non-water",Bungdikali,4,101126,1.3833789825439453
+2015,"F all non-built, non-water",Devchuli,350,124692,3.8974227905273438
+2015,"F all non-built, non-water",Gaidakot,490,170489,3.7471866607666016
+2015,"F all non-built, non-water",Hupsekot,186,210373,4.622337341308594
+2015,"F all non-built, non-water",Kawasoti,632,119137,3.6215362548828125
+2015,"F all non-built, non-water",Madhyabindu,143,256261,3.316131591796875
+2015,"G rural ring 1-5 km, vegetated",District,2106,1032202,4.7939910888671875
+2015,"G rural ring 1-5 km, vegetated",Binayee Tribeni,238,255887,3.717609405517578
+2015,"G rural ring 1-5 km, vegetated",Bulingtar,63,119678,1.6888351440429688
+2015,"G rural ring 1-5 km, vegetated",Bungdikali,4,57572,0.6716136932373047
+2015,"G rural ring 1-5 km, vegetated",Devchuli,350,82341,4.770633697509766
+2015,"G rural ring 1-5 km, vegetated",Gaidakot,490,113133,4.736896514892578
+2015,"G rural ring 1-5 km, vegetated",Hupsekot,186,143901,4.801364898681641
+2015,"G rural ring 1-5 km, vegetated",Kawasoti,632,60191,4.762475967407227
+2015,"G rural ring 1-5 km, vegetated",Madhyabindu,143,199499,4.002119064331055
+2015,"H rural ring 2-5 km, non-built non-water",District,2106,686864,5.25322151184082
+2015,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,238,186976,4.127666473388672
+2015,"H rural ring 2-5 km, non-built non-water",Bulingtar,63,81786,1.8975677490234375
+2015,"H rural ring 2-5 km, non-built non-water",Bungdikali,4,51469,0.8315391540527344
+2015,"H rural ring 2-5 km, non-built non-water",Devchuli,350,54571,5.567138671875
+2015,"H rural ring 2-5 km, non-built non-water",Gaidakot,490,65153,4.947248458862305
+2015,"H rural ring 2-5 km, non-built non-water",Hupsekot,186,93923,5.137250900268555
+2015,"H rural ring 2-5 km, non-built non-water",Kawasoti,632,13911,6.12016487121582
+2015,"H rural ring 2-5 km, non-built non-water",Madhyabindu,143,139075,4.415901184082031
+2015,WC tree+grass (baseline),District,28744,1168106,4.49669075012207
+2015,WC cropland,District,28744,221399,0.1902923583984375
+2015,"WC all non-built, non-water",District,28744,1432777,3.688638687133789
+2016,A forest (baseline),District,2327,952969,6.715553283691406
+2016,A forest (baseline),Binayee Tribeni,270,232400,3.2052688598632812
+2016,A forest (baseline),Bulingtar,70,118309,4.5728912353515625
+2016,A forest (baseline),Bungdikali,5,71336,1.770742416381836
+2016,A forest (baseline),Devchuli,424,73757,9.631694793701172
+2016,A forest (baseline),Gaidakot,536,120610,4.353477478027344
+2016,A forest (baseline),Hupsekot,187,144734,6.137500762939453
+2016,A forest (baseline),Kawasoti,680,35275,5.533420562744141
+2016,A forest (baseline),Madhyabindu,155,156548,2.8078956604003906
+2016,B forest+other wooded land,District,2327,973136,6.645999908447266
+2016,B forest+other wooded land,Binayee Tribeni,270,235502,3.1792869567871094
+2016,B forest+other wooded land,Bulingtar,70,121835,4.435876846313477
+2016,B forest+other wooded land,Bungdikali,5,73928,1.5985946655273438
+2016,B forest+other wooded land,Devchuli,424,74798,9.563682556152344
+2016,B forest+other wooded land,Gaidakot,536,122092,4.300296783447266
+2016,B forest+other wooded land,Hupsekot,187,148335,6.099754333496094
+2016,B forest+other wooded land,Kawasoti,680,37445,5.287120819091797
+2016,B forest+other wooded land,Madhyabindu,155,159201,2.7782669067382812
+2016,C forest+wooded+grassland,District,2327,985733,6.613868713378906
+2016,C forest+wooded+grassland,Binayee Tribeni,270,238823,3.1282119750976562
+2016,C forest+wooded+grassland,Bulingtar,70,123245,4.396488189697266
+2016,C forest+wooded+grassland,Bungdikali,5,74380,1.5826396942138672
+2016,C forest+wooded+grassland,Devchuli,424,75540,9.551837921142578
+2016,C forest+wooded+grassland,Gaidakot,536,122818,4.291973114013672
+2016,C forest+wooded+grassland,Hupsekot,187,152579,6.05633544921875
+2016,C forest+wooded+grassland,Kawasoti,680,37833,5.261619567871094
+2016,C forest+wooded+grassland,Madhyabindu,155,160515,2.7546234130859375
+2016,D cropland,District,2327,438019,0.9912643432617188
+2016,D cropland,Binayee Tribeni,270,63693,-1.303741455078125
+2016,D cropland,Bulingtar,70,37176,-2.0515365600585938
+2016,D cropland,Bungdikali,5,26187,-3.243488311767578
+2016,D cropland,Devchuli,424,48461,0.056461334228515625
+2016,D cropland,Gaidakot,536,44848,-2.138225555419922
+2016,D cropland,Hupsekot,187,55493,2.8662338256835938
+2016,D cropland,Kawasoti,680,78777,1.0458908081054688
+2016,D cropland,Madhyabindu,155,83384,-0.8321304321289062
+2016,"E all vegetated (4,7,10,11)",District,2327,1423752,4.884067535400391
+2016,"E all vegetated (4,7,10,11)",Binayee Tribeni,270,302516,2.1950912475585938
+2016,"E all vegetated (4,7,10,11)",Bulingtar,70,160421,2.9022216796875
+2016,"E all vegetated (4,7,10,11)",Bungdikali,5,100567,0.3259468078613281
+2016,"E all vegetated (4,7,10,11)",Devchuli,424,124001,5.840934753417969
+2016,"E all vegetated (4,7,10,11)",Gaidakot,536,167666,2.5719985961914062
+2016,"E all vegetated (4,7,10,11)",Hupsekot,187,208072,5.205532073974609
+2016,"E all vegetated (4,7,10,11)",Kawasoti,680,116610,2.4136428833007812
+2016,"E all vegetated (4,7,10,11)",Madhyabindu,155,243899,1.5283889770507812
+2016,"F all non-built, non-water",District,2327,1459755,4.779857635498047
+2016,"F all non-built, non-water",Binayee Tribeni,270,316005,1.9969863891601562
+2016,"F all non-built, non-water",Bulingtar,70,161651,2.8657188415527344
+2016,"F all non-built, non-water",Bungdikali,5,101159,0.30702972412109375
+2016,"F all non-built, non-water",Devchuli,424,124645,5.80670166015625
+2016,"F all non-built, non-water",Gaidakot,536,170539,2.568084716796875
+2016,"F all non-built, non-water",Hupsekot,187,210401,5.1336212158203125
+2016,"F all non-built, non-water",Kawasoti,680,119129,2.3243560791015625
+2016,"F all non-built, non-water",Madhyabindu,155,256226,1.3094482421875
+2016,"G rural ring 1-5 km, vegetated",District,2327,1018962,5.537746429443359
+2016,"G rural ring 1-5 km, vegetated",Binayee Tribeni,270,253679,2.6748085021972656
+2016,"G rural ring 1-5 km, vegetated",Bulingtar,70,119394,2.553028106689453
+2016,"G rural ring 1-5 km, vegetated",Bungdikali,5,63835,-1.2056083679199219
+2016,"G rural ring 1-5 km, vegetated",Devchuli,424,74438,8.352668762207031
+2016,"G rural ring 1-5 km, vegetated",Gaidakot,536,112277,3.9056549072265625
+2016,"G rural ring 1-5 km, vegetated",Hupsekot,187,143698,5.148628234863281
+2016,"G rural ring 1-5 km, vegetated",Kawasoti,680,56712,3.837482452392578
+2016,"G rural ring 1-5 km, vegetated",Madhyabindu,155,194929,1.9524459838867188
+2016,"H rural ring 2-5 km, non-built non-water",District,2327,668559,6.221019744873047
+2016,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,270,183887,3.1691322326660156
+2016,"H rural ring 2-5 km, non-built non-water",Bulingtar,70,81491,3.212055206298828
+2016,"H rural ring 2-5 km, non-built non-water",Bungdikali,5,55679,-1.0841140747070312
+2016,"H rural ring 2-5 km, non-built non-water",Devchuli,424,46667,9.542861938476562
+2016,"H rural ring 2-5 km, non-built non-water",Gaidakot,536,64809,3.788227081298828
+2016,"H rural ring 2-5 km, non-built non-water",Hupsekot,187,93868,5.647518157958984
+2016,"H rural ring 2-5 km, non-built non-water",Kawasoti,680,9816,6.5008697509765625
+2016,"H rural ring 2-5 km, non-built non-water",Madhyabindu,155,132342,2.4646873474121094
+2016,WC tree+grass (baseline),District,28739,1168028,5.937309265136719
+2016,WC cropland,District,28739,221369,0.17313385009765625
+2016,"WC all non-built, non-water",District,28739,1432654,4.908664703369141
+2017,A forest (baseline),District,2879,958558,5.002285003662109
+2017,A forest (baseline),Binayee Tribeni,362,232808,4.028926849365234
+2017,A forest (baseline),Bulingtar,78,120733,3.066509246826172
+2017,A forest (baseline),Bungdikali,5,73523,-0.41304969787597656
+2017,A forest (baseline),Devchuli,542,73556,5.935018539428711
+2017,A forest (baseline),Gaidakot,651,120774,5.011526107788086
+2017,A forest (baseline),Hupsekot,193,145172,6.57421875
+2017,A forest (baseline),Kawasoti,826,35359,5.040285110473633
+2017,A forest (baseline),Madhyabindu,222,156633,3.685749053955078
+2017,B forest+other wooded land,District,2879,979895,4.9360504150390625
+2017,B forest+other wooded land,Binayee Tribeni,362,236463,3.9842987060546875
+2017,B forest+other wooded land,Bulingtar,78,123967,2.9751968383789062
+2017,B forest+other wooded land,Bungdikali,5,75618,-0.48525047302246094
+2017,B forest+other wooded land,Devchuli,542,74781,5.873815536499023
+2017,B forest+other wooded land,Gaidakot,651,122309,4.960899353027344
+2017,B forest+other wooded land,Hupsekot,193,148782,6.522069931030273
+2017,B forest+other wooded land,Kawasoti,826,38189,4.82891845703125
+2017,B forest+other wooded land,Madhyabindu,222,159786,3.63983154296875
+2017,C forest+wooded+grassland,District,2879,992531,4.893253326416016
+2017,C forest+wooded+grassland,Binayee Tribeni,362,239798,3.9381256103515625
+2017,C forest+wooded+grassland,Bulingtar,78,125391,2.9271717071533203
+2017,C forest+wooded+grassland,Bungdikali,5,76060,-0.5107212066650391
+2017,C forest+wooded+grassland,Devchuli,542,75531,5.850996017456055
+2017,C forest+wooded+grassland,Gaidakot,651,122999,4.9422454833984375
+2017,C forest+wooded+grassland,Hupsekot,193,153160,6.4507598876953125
+2017,C forest+wooded+grassland,Kawasoti,826,38577,4.8089447021484375
+2017,C forest+wooded+grassland,Madhyabindu,222,161015,3.618011474609375
+2017,D cropland,District,2879,428647,0.4931182861328125
+2017,D cropland,Binayee Tribeni,362,61764,-1.0846824645996094
+2017,D cropland,Bulingtar,78,35057,-1.8063507080078125
+2017,D cropland,Bungdikali,5,24562,-4.091554641723633
+2017,D cropland,Devchuli,542,48137,0.4939537048339844
+2017,D cropland,Gaidakot,651,44418,0.5003280639648438
+2017,D cropland,Hupsekot,193,54669,2.9482688903808594
+2017,D cropland,Kawasoti,826,77827,1.1933975219726562
+2017,D cropland,Madhyabindu,222,82213,0.2999114990234375
+2017,"E all vegetated (4,7,10,11)",District,2879,1421178,3.566112518310547
+2017,"E all vegetated (4,7,10,11)",Binayee Tribeni,362,301562,2.9093894958496094
+2017,"E all vegetated (4,7,10,11)",Bulingtar,78,160448,1.8929252624511719
+2017,"E all vegetated (4,7,10,11)",Bungdikali,5,100622,-1.384805679321289
+2017,"E all vegetated (4,7,10,11)",Devchuli,542,123668,3.7658023834228516
+2017,"E all vegetated (4,7,10,11)",Gaidakot,651,167417,3.7637462615966797
+2017,"E all vegetated (4,7,10,11)",Hupsekot,193,207829,5.5294342041015625
+2017,"E all vegetated (4,7,10,11)",Kawasoti,826,116404,2.391613006591797
+2017,"E all vegetated (4,7,10,11)",Madhyabindu,222,243228,2.4964675903320312
+2017,"F all non-built, non-water",District,2879,1459843,3.4469070434570312
+2017,"F all non-built, non-water",Binayee Tribeni,362,316033,2.715465545654297
+2017,"F all non-built, non-water",Bulingtar,78,161726,1.8611946105957031
+2017,"F all non-built, non-water",Bungdikali,5,101174,-1.4028244018554688
+2017,"F all non-built, non-water",Devchuli,542,124539,3.753927230834961
+2017,"F all non-built, non-water",Gaidakot,651,170731,3.6754112243652344
+2017,"F all non-built, non-water",Hupsekot,193,210391,5.45867919921875
+2017,"F all non-built, non-water",Kawasoti,826,119036,2.314098358154297
+2017,"F all non-built, non-water",Madhyabindu,222,256213,2.3002471923828125
+2017,"G rural ring 1-5 km, vegetated",District,2879,998131,4.129457473754883
+2017,"G rural ring 1-5 km, vegetated",Binayee Tribeni,362,246757,3.4464492797851562
+2017,"G rural ring 1-5 km, vegetated",Bulingtar,78,117637,1.7674007415771484
+2017,"G rural ring 1-5 km, vegetated",Bungdikali,5,63984,-1.6328620910644531
+2017,"G rural ring 1-5 km, vegetated",Devchuli,542,72671,5.245460510253906
+2017,"G rural ring 1-5 km, vegetated",Gaidakot,651,110341,4.824029922485352
+2017,"G rural ring 1-5 km, vegetated",Hupsekot,193,143687,5.831127166748047
+2017,"G rural ring 1-5 km, vegetated",Kawasoti,826,53012,3.6426734924316406
+2017,"G rural ring 1-5 km, vegetated",Madhyabindu,222,190042,2.9638442993164062
+2017,"H rural ring 2-5 km, non-built non-water",District,2879,636386,4.526910781860352
+2017,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,362,168682,3.8598766326904297
+2017,"H rural ring 2-5 km, non-built non-water",Bulingtar,78,76034,2.1073226928710938
+2017,"H rural ring 2-5 km, non-built non-water",Bungdikali,5,53197,-1.4666461944580078
+2017,"H rural ring 2-5 km, non-built non-water",Devchuli,542,46243,5.915559768676758
+2017,"H rural ring 2-5 km, non-built non-water",Gaidakot,651,61085,5.122074127197266
+2017,"H rural ring 2-5 km, non-built non-water",Hupsekot,193,93739,5.9149169921875
+2017,"H rural ring 2-5 km, non-built non-water",Kawasoti,826,8930,5.252464294433594
+2017,"H rural ring 2-5 km, non-built non-water",Madhyabindu,222,128476,3.352863311767578
+2017,WC tree+grass (baseline),District,28744,1168106,3.9470386505126953
+2017,WC cropland,District,28744,221399,-0.10357284545898438
+2017,"WC all non-built, non-water",District,28744,1432778,3.1873340606689453
+2018,A forest (baseline),District,7563,968151,6.821910858154297
+2018,A forest (baseline),Binayee Tribeni,814,234469,4.687351226806641
+2018,A forest (baseline),Bulingtar,116,122661,3.721921920776367
+2018,A forest (baseline),Bungdikali,5,75501,2.9258270263671875
+2018,A forest (baseline),Devchuli,1443,73289,8.403602600097656
+2018,A forest (baseline),Gaidakot,1844,121345,5.574489593505859
+2018,A forest (baseline),Hupsekot,310,146627,5.885890960693359
+2018,A forest (baseline),Kawasoti,2458,36206,5.98223876953125
+2018,A forest (baseline),Madhyabindu,573,158053,5.4710540771484375
+2018,B forest+other wooded land,District,7563,981962,6.778644561767578
+2018,B forest+other wooded land,Binayee Tribeni,814,236951,4.65492057800293
+2018,B forest+other wooded land,Bulingtar,116,124892,3.654726028442383
+2018,B forest+other wooded land,Bungdikali,5,76672,2.8571529388427734
+2018,B forest+other wooded land,Devchuli,1443,74085,8.356992721557617
+2018,B forest+other wooded land,Gaidakot,1844,122392,5.5507659912109375
+2018,B forest+other wooded land,Hupsekot,310,148574,5.869720458984375
+2018,B forest+other wooded land,Kawasoti,2458,38267,5.861381530761719
+2018,B forest+other wooded land,Madhyabindu,573,160129,5.432611465454102
+2018,C forest+wooded+grassland,District,7563,994598,6.762979507446289
+2018,C forest+wooded+grassland,Binayee Tribeni,814,240305,4.613765716552734
+2018,C forest+wooded+grassland,Bulingtar,116,126250,3.630075454711914
+2018,C forest+wooded+grassland,Bungdikali,5,77085,2.8519630432128906
+2018,C forest+wooded+grassland,Devchuli,1443,74814,8.357940673828125
+2018,C forest+wooded+grassland,Gaidakot,1844,123084,5.537158966064453
+2018,C forest+wooded+grassland,Hupsekot,310,152995,5.883981704711914
+2018,C forest+wooded+grassland,Kawasoti,2458,38718,5.834896087646484
+2018,C forest+wooded+grassland,Madhyabindu,573,161347,5.409761428833008
+2018,D cropland,District,7563,417594,2.049957275390625
+2018,D cropland,Binayee Tribeni,814,60186,0.5019264221191406
+2018,D cropland,Bulingtar,116,33705,-0.6807632446289062
+2018,D cropland,Bungdikali,5,22893,-2.023763656616211
+2018,D cropland,Devchuli,1443,47362,1.7487068176269531
+2018,D cropland,Gaidakot,1844,43080,1.2125091552734375
+2018,D cropland,Hupsekot,310,53337,3.755849838256836
+2018,D cropland,Kawasoti,2458,76017,2.0137290954589844
+2018,D cropland,Madhyabindu,573,81014,0.3694000244140625
+2018,"E all vegetated (4,7,10,11)",District,7563,1412192,5.36931037902832
+2018,"E all vegetated (4,7,10,11)",Binayee Tribeni,814,300491,3.7901973724365234
+2018,"E all vegetated (4,7,10,11)",Bulingtar,116,159955,2.7217140197753906
+2018,"E all vegetated (4,7,10,11)",Bungdikali,5,99978,1.7355175018310547
+2018,"E all vegetated (4,7,10,11)",Devchuli,1443,122176,5.795846939086914
+2018,"E all vegetated (4,7,10,11)",Gaidakot,1844,166164,4.4159393310546875
+2018,"E all vegetated (4,7,10,11)",Hupsekot,310,206332,5.333858489990234
+2018,"E all vegetated (4,7,10,11)",Kawasoti,2458,114735,3.303203582763672
+2018,"E all vegetated (4,7,10,11)",Madhyabindu,573,242361,3.7249183654785156
+2018,"F all non-built, non-water",District,7563,1452450,5.22337532043457
+2018,"F all non-built, non-water",Binayee Tribeni,814,315181,3.5949783325195312
+2018,"F all non-built, non-water",Bulingtar,116,161207,2.685466766357422
+2018,"F all non-built, non-water",Bungdikali,5,100524,1.6945743560791016
+2018,"F all non-built, non-water",Devchuli,1443,123297,5.761648178100586
+2018,"F all non-built, non-water",Gaidakot,1844,169884,4.333288192749023
+2018,"F all non-built, non-water",Hupsekot,310,208939,5.248420715332031
+2018,"F all non-built, non-water",Kawasoti,2458,117508,3.238109588623047
+2018,"F all non-built, non-water",Madhyabindu,573,255910,3.4784889221191406
+2018,"G rural ring 1-5 km, vegetated",District,7563,923694,6.429666519165039
+2018,"G rural ring 1-5 km, vegetated",Binayee Tribeni,814,228863,4.517086029052734
+2018,"G rural ring 1-5 km, vegetated",Bulingtar,116,112822,2.9187793731689453
+2018,"G rural ring 1-5 km, vegetated",Bungdikali,5,73895,1.3927898406982422
+2018,"G rural ring 1-5 km, vegetated",Devchuli,1443,66084,8.502494812011719
+2018,"G rural ring 1-5 km, vegetated",Gaidakot,1844,99670,5.604555130004883
+2018,"G rural ring 1-5 km, vegetated",Hupsekot,310,146096,5.848505020141602
+2018,"G rural ring 1-5 km, vegetated",Kawasoti,2458,24448,6.2678375244140625
+2018,"G rural ring 1-5 km, vegetated",Madhyabindu,573,171816,4.776485443115234
+2018,"H rural ring 2-5 km, non-built non-water",District,7563,554046,7.099098205566406
+2018,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,814,140277,4.968048095703125
+2018,"H rural ring 2-5 km, non-built non-water",Bulingtar,116,61173,4.199789047241211
+2018,"H rural ring 2-5 km, non-built non-water",Bungdikali,5,60003,1.5497570037841797
+2018,"H rural ring 2-5 km, non-built non-water",Devchuli,1443,37620,8.769903182983398
+2018,"H rural ring 2-5 km, non-built non-water",Gaidakot,1844,54218,5.814001083374023
+2018,"H rural ring 2-5 km, non-built non-water",Hupsekot,310,91206,6.737464904785156
+2018,"H rural ring 2-5 km, non-built non-water",Kawasoti,2458,4042,9.83759880065918
+2018,"H rural ring 2-5 km, non-built non-water",Madhyabindu,573,105507,5.549400329589844
+2018,WC tree+grass (baseline),District,28742,1164845,5.520944595336914
+2018,WC cropland,District,28742,221378,0.47940826416015625
+2018,"WC all non-built, non-water",District,28742,1429465,4.603296279907227
+2019,A forest (baseline),District,7598,966573,5.9729766845703125
+2019,A forest (baseline),Binayee Tribeni,829,234100,3.6775970458984375
+2019,A forest (baseline),Bulingtar,116,122987,2.494518280029297
+2019,A forest (baseline),Bungdikali,5,76265,-2.3508472442626953
+2019,A forest (baseline),Devchuli,1448,72972,6.905963897705078
+2019,A forest (baseline),Gaidakot,1864,120930,4.918247222900391
+2019,A forest (baseline),Hupsekot,308,146168,7.138343811035156
+2019,A forest (baseline),Kawasoti,2460,35625,5.168907165527344
+2019,A forest (baseline),Madhyabindu,568,157526,5.782077789306641
+2019,B forest+other wooded land,District,7598,989130,5.9207305908203125
+2019,B forest+other wooded land,Binayee Tribeni,829,237971,3.6396865844726562
+2019,B forest+other wooded land,Bulingtar,116,126759,2.421754837036133
+2019,B forest+other wooded land,Bungdikali,5,78380,-2.389738082885742
+2019,B forest+other wooded land,Devchuli,1448,74369,6.832286834716797
+2019,B forest+other wooded land,Gaidakot,1864,122442,4.885656356811523
+2019,B forest+other wooded land,Hupsekot,308,149703,7.075481414794922
+2019,B forest+other wooded land,Kawasoti,2460,38848,4.981082916259766
+2019,B forest+other wooded land,Madhyabindu,568,160658,5.739635467529297
+2019,C forest+wooded+grassland,District,7598,1002249,5.89128303527832
+2019,C forest+wooded+grassland,Binayee Tribeni,829,241327,3.6011199951171875
+2019,C forest+wooded+grassland,Bulingtar,116,128232,2.3911895751953125
+2019,C forest+wooded+grassland,Bungdikali,5,78835,-2.401456832885742
+2019,C forest+wooded+grassland,Devchuli,1448,75230,6.835563659667969
+2019,C forest+wooded+grassland,Gaidakot,1864,123102,4.8734283447265625
+2019,C forest+wooded+grassland,Hupsekot,308,154474,7.0382080078125
+2019,C forest+wooded+grassland,Kawasoti,2460,39242,4.965690612792969
+2019,C forest+wooded+grassland,Madhyabindu,568,161807,5.717609405517578
+2019,D cropland,District,7598,412114,1.5557327270507812
+2019,D cropland,Binayee Tribeni,829,59048,-0.26741790771484375
+2019,D cropland,Bulingtar,116,32170,-0.7059593200683594
+2019,D cropland,Bungdikali,5,21822,-4.48811149597168
+2019,D cropland,Devchuli,1448,47229,0.868255615234375
+2019,D cropland,Gaidakot,1864,42901,0.392120361328125
+2019,D cropland,Hupsekot,308,53155,3.1837615966796875
+2019,D cropland,Kawasoti,2460,75365,1.6600875854492188
+2019,D cropland,Madhyabindu,568,80424,1.500244140625
+2019,"E all vegetated (4,7,10,11)",District,7598,1414363,4.628002166748047
+2019,"E all vegetated (4,7,10,11)",Binayee Tribeni,829,300375,2.8406410217285156
+2019,"E all vegetated (4,7,10,11)",Bulingtar,116,160402,1.770029067993164
+2019,"E all vegetated (4,7,10,11)",Bungdikali,5,100657,-2.8538341522216797
+2019,"E all vegetated (4,7,10,11)",Devchuli,1448,122459,4.534141540527344
+2019,"E all vegetated (4,7,10,11)",Gaidakot,1864,166003,3.715301513671875
+2019,"E all vegetated (4,7,10,11)",Hupsekot,308,207629,6.051433563232422
+2019,"E all vegetated (4,7,10,11)",Kawasoti,2460,114607,2.791942596435547
+2019,"E all vegetated (4,7,10,11)",Madhyabindu,568,242231,4.317386627197266
+2019,"F all non-built, non-water",District,7598,1453477,4.495609283447266
+2019,"F all non-built, non-water",Binayee Tribeni,829,314704,2.6521072387695312
+2019,"F all non-built, non-water",Bulingtar,116,161540,1.7495880126953125
+2019,"F all non-built, non-water",Bungdikali,5,101131,-2.866046905517578
+2019,"F all non-built, non-water",Devchuli,1448,123676,4.511390686035156
+2019,"F all non-built, non-water",Gaidakot,1864,169539,3.6525115966796875
+2019,"F all non-built, non-water",Hupsekot,308,210071,5.979331970214844
+2019,"F all non-built, non-water",Kawasoti,2460,117386,2.6943283081054688
+2019,"F all non-built, non-water",Madhyabindu,568,255430,4.064914703369141
+2019,"G rural ring 1-5 km, vegetated",District,7598,932500,5.54005241394043
+2019,"G rural ring 1-5 km, vegetated",Binayee Tribeni,829,232124,3.430835723876953
+2019,"G rural ring 1-5 km, vegetated",Bulingtar,116,114815,1.8179397583007812
+2019,"G rural ring 1-5 km, vegetated",Bungdikali,5,74273,-3.147754669189453
+2019,"G rural ring 1-5 km, vegetated",Devchuli,1448,64687,6.709306716918945
+2019,"G rural ring 1-5 km, vegetated",Gaidakot,1864,100143,4.905384063720703
+2019,"G rural ring 1-5 km, vegetated",Hupsekot,308,148989,6.638252258300781
+2019,"G rural ring 1-5 km, vegetated",Kawasoti,2460,24561,5.336437225341797
+2019,"G rural ring 1-5 km, vegetated",Madhyabindu,568,172908,5.240520477294922
+2019,"H rural ring 2-5 km, non-built non-water",District,7598,568576,5.795860290527344
+2019,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,829,144995,3.6846561431884766
+2019,"H rural ring 2-5 km, non-built non-water",Bulingtar,116,64426,1.6605033874511719
+2019,"H rural ring 2-5 km, non-built non-water",Bungdikali,5,60573,-3.1732215881347656
+2019,"H rural ring 2-5 km, non-built non-water",Devchuli,1448,39591,7.186489105224609
+2019,"H rural ring 2-5 km, non-built non-water",Gaidakot,1864,54312,4.945209503173828
+2019,"H rural ring 2-5 km, non-built non-water",Hupsekot,308,93705,6.932537078857422
+2019,"H rural ring 2-5 km, non-built non-water",Kawasoti,2460,4042,6.737422943115234
+2019,"H rural ring 2-5 km, non-built non-water",Madhyabindu,568,106932,5.671867370605469
+2019,WC tree+grass (baseline),District,28744,1168105,4.826820373535156
+2019,WC cropland,District,28744,221399,0.4303855895996094
+2019,"WC all non-built, non-water",District,28744,1432772,4.017730712890625
+2020,A forest (baseline),District,10421,979826,7.6202545166015625
+2020,A forest (baseline),Binayee Tribeni,1481,240045,6.257354736328125
+2020,A forest (baseline),Bulingtar,119,123788,5.166492462158203
+2020,A forest (baseline),Bungdikali,44,77119,6.797090530395508
+2020,A forest (baseline),Devchuli,1168,72199,9.268882751464844
+2020,A forest (baseline),Gaidakot,3556,120103,7.296667098999023
+2020,A forest (baseline),Hupsekot,493,149732,7.541078567504883
+2020,A forest (baseline),Kawasoti,2447,37937,7.462577819824219
+2020,A forest (baseline),Madhyabindu,1113,158903,5.342601776123047
+2020,B forest+other wooded land,District,10421,994073,7.588039398193359
+2020,B forest+other wooded land,Binayee Tribeni,1481,241843,6.2386627197265625
+2020,B forest+other wooded land,Bulingtar,119,125177,5.132631301879883
+2020,B forest+other wooded land,Bungdikali,44,78220,6.758270263671875
+2020,B forest+other wooded land,Devchuli,1168,73201,9.23586654663086
+2020,B forest+other wooded land,Gaidakot,3556,120818,7.280275344848633
+2020,B forest+other wooded land,Hupsekot,493,154346,7.50694465637207
+2020,B forest+other wooded land,Kawasoti,2447,39179,7.3392333984375
+2020,B forest+other wooded land,Madhyabindu,1113,161289,5.323032379150391
+2020,C forest+wooded+grassland,District,10421,1033116,7.372158050537109
+2020,C forest+wooded+grassland,Binayee Tribeni,1481,250131,6.063085556030273
+2020,C forest+wooded+grassland,Bulingtar,119,128818,5.009557723999023
+2020,C forest+wooded+grassland,Bungdikali,44,79644,6.673900604248047
+2020,C forest+wooded+grassland,Devchuli,1168,74755,9.152214050292969
+2020,C forest+wooded+grassland,Gaidakot,3556,125327,7.100561141967773
+2020,C forest+wooded+grassland,Hupsekot,493,160710,7.29942512512207
+2020,C forest+wooded+grassland,Kawasoti,2447,41451,6.90458869934082
+2020,C forest+wooded+grassland,Madhyabindu,1113,172280,4.920938491821289
+2020,D cropland,District,10421,414851,0.8952751159667969
+2020,D cropland,Binayee Tribeni,1481,61062,-0.18510818481445312
+2020,D cropland,Bulingtar,119,32977,-0.3310260772705078
+2020,D cropland,Bungdikali,44,21470,0.8182525634765625
+2020,D cropland,Devchuli,1168,49229,0.3696327209472656
+2020,D cropland,Gaidakot,3556,42977,-0.4427070617675781
+2020,D cropland,Hupsekot,493,49121,1.522186279296875
+2020,D cropland,Kawasoti,2447,75809,0.8116455078125
+2020,D cropland,Madhyabindu,1113,82206,0.12974929809570312
+2020,"E all vegetated (4,7,10,11)",District,10421,1447967,5.51649284362793
+2020,"E all vegetated (4,7,10,11)",Binayee Tribeni,1481,311193,4.837068557739258
+2020,"E all vegetated (4,7,10,11)",Bulingtar,119,161795,3.921039581298828
+2020,"E all vegetated (4,7,10,11)",Bungdikali,44,101114,5.430543899536133
+2020,"E all vegetated (4,7,10,11)",Devchuli,1168,123984,5.665008544921875
+2020,"E all vegetated (4,7,10,11)",Gaidakot,3556,168304,5.1743621826171875
+2020,"E all vegetated (4,7,10,11)",Hupsekot,493,209831,5.946985244750977
+2020,"E all vegetated (4,7,10,11)",Kawasoti,2447,117260,2.9654808044433594
+2020,"E all vegetated (4,7,10,11)",Madhyabindu,1113,254486,3.3732547760009766
+2020,"F all non-built, non-water",District,10421,1455606,5.484375
+2020,"F all non-built, non-water",Binayee Tribeni,1481,315333,4.751380920410156
+2020,"F all non-built, non-water",Bulingtar,119,162176,3.907564163208008
+2020,"F all non-built, non-water",Bungdikali,44,101328,5.413450241088867
+2020,"F all non-built, non-water",Devchuli,1168,124006,5.664236068725586
+2020,"F all non-built, non-water",Gaidakot,3556,169244,5.146978378295898
+2020,"F all non-built, non-water",Hupsekot,493,209975,5.941577911376953
+2020,"F all non-built, non-water",Kawasoti,2447,117323,2.9636077880859375
+2020,"F all non-built, non-water",Madhyabindu,1113,256221,3.3240699768066406
+2020,"G rural ring 1-5 km, vegetated",District,10421,857785,7.037799835205078
+2020,"G rural ring 1-5 km, vegetated",Binayee Tribeni,1481,194794,5.899602890014648
+2020,"G rural ring 1-5 km, vegetated",Bulingtar,119,118845,4.314188003540039
+2020,"G rural ring 1-5 km, vegetated",Bungdikali,44,77517,5.572088241577148
+2020,"G rural ring 1-5 km, vegetated",Devchuli,1168,66006,8.973752975463867
+2020,"G rural ring 1-5 km, vegetated",Gaidakot,3556,90159,7.190004348754883
+2020,"G rural ring 1-5 km, vegetated",Hupsekot,493,140724,6.761800765991211
+2020,"G rural ring 1-5 km, vegetated",Kawasoti,2447,27565,6.664201736450195
+2020,"G rural ring 1-5 km, vegetated",Madhyabindu,1113,142175,4.620201110839844
+2020,"H rural ring 2-5 km, non-built non-water",District,10421,425778,7.654685974121094
+2020,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,1481,97949,6.266366958618164
+2020,"H rural ring 2-5 km, non-built non-water",Bulingtar,119,61290,5.35972785949707
+2020,"H rural ring 2-5 km, non-built non-water",Bungdikali,44,48317,6.62864875793457
+2020,"H rural ring 2-5 km, non-built non-water",Devchuli,1168,36092,9.383539199829102
+2020,"H rural ring 2-5 km, non-built non-water",Gaidakot,3556,40821,7.184261322021484
+2020,"H rural ring 2-5 km, non-built non-water",Hupsekot,493,76643,7.021535873413086
+2020,"H rural ring 2-5 km, non-built non-water",Kawasoti,2447,3812,8.192663192749023
+2020,"H rural ring 2-5 km, non-built non-water",Madhyabindu,1113,60854,5.414236068725586
+2020,WC tree+grass (baseline),District,28744,1168106,6.762870788574219
+2020,WC cropland,District,28744,221399,0.162353515625
+2020,"WC all non-built, non-water",District,28744,1432777,5.567964553833008
+2021,A forest (baseline),District,6089,964133,5.881734848022461
+2021,A forest (baseline),Binayee Tribeni,548,235547,3.7489871978759766
+2021,A forest (baseline),Bulingtar,65,120075,3.116556167602539
+2021,A forest (baseline),Bungdikali,0,77315,
+2021,A forest (baseline),Devchuli,854,71732,6.274412155151367
+2021,A forest (baseline),Gaidakot,2413,119476,6.864265441894531
+2021,A forest (baseline),Hupsekot,292,147867,5.075355529785156
+2021,A forest (baseline),Kawasoti,1408,34766,4.751043319702148
+2021,A forest (baseline),Madhyabindu,509,157355,4.6061859130859375
+2021,B forest+other wooded land,District,6089,979674,5.847358703613281
+2021,B forest+other wooded land,Binayee Tribeni,548,239438,3.7083282470703125
+2021,B forest+other wooded land,Bulingtar,65,121119,3.0961074829101562
+2021,B forest+other wooded land,Bungdikali,0,78082,
+2021,B forest+other wooded land,Devchuli,854,72962,6.229286193847656
+2021,B forest+other wooded land,Gaidakot,2413,120044,6.854021072387695
+2021,B forest+other wooded land,Hupsekot,292,151952,5.050666809082031
+2021,B forest+other wooded land,Kawasoti,1408,36527,4.614086151123047
+2021,B forest+other wooded land,Madhyabindu,509,159550,4.590839385986328
+2021,C forest+wooded+grassland,District,6089,1025618,5.666727066040039
+2021,C forest+wooded+grassland,Binayee Tribeni,548,249283,3.5970802307128906
+2021,C forest+wooded+grassland,Bulingtar,65,124905,2.9709243774414062
+2021,C forest+wooded+grassland,Bungdikali,0,79445,
+2021,C forest+wooded+grassland,Devchuli,854,74877,6.152797698974609
+2021,C forest+wooded+grassland,Gaidakot,2413,124752,6.717567443847656
+2021,C forest+wooded+grassland,Hupsekot,292,160385,4.889804840087891
+2021,C forest+wooded+grassland,Kawasoti,1408,39959,4.266849517822266
+2021,C forest+wooded+grassland,Madhyabindu,509,172012,4.260231018066406
+2021,D cropland,District,6089,424242,1.3675994873046875
+2021,D cropland,Binayee Tribeni,548,62438,0.24203872680664062
+2021,D cropland,Bulingtar,65,36606,-2.5216846466064453
+2021,D cropland,Bungdikali,0,21609,
+2021,D cropland,Devchuli,854,49379,0.5381088256835938
+2021,D cropland,Gaidakot,2413,44106,1.4330558776855469
+2021,D cropland,Hupsekot,292,49684,1.8299064636230469
+2021,D cropland,Kawasoti,1408,77820,0.9210987091064453
+2021,D cropland,Madhyabindu,509,82600,0.5975532531738281
+2021,"E all vegetated (4,7,10,11)",District,6089,1449860,4.40876579284668
+2021,"E all vegetated (4,7,10,11)",Binayee Tribeni,548,311721,2.9250640869140625
+2021,"E all vegetated (4,7,10,11)",Bulingtar,65,161511,1.7260398864746094
+2021,"E all vegetated (4,7,10,11)",Bungdikali,0,101054,
+2021,"E all vegetated (4,7,10,11)",Devchuli,854,124256,3.9215354919433594
+2021,"E all vegetated (4,7,10,11)",Gaidakot,2413,168858,5.337242126464844
+2021,"E all vegetated (4,7,10,11)",Hupsekot,292,210069,4.166101455688477
+2021,"E all vegetated (4,7,10,11)",Kawasoti,1408,117779,2.056215286254883
+2021,"E all vegetated (4,7,10,11)",Madhyabindu,509,254612,3.072000503540039
+2021,"F all non-built, non-water",District,6089,1457986,4.383781433105469
+2021,"F all non-built, non-water",Binayee Tribeni,548,316080,2.8687496185302734
+2021,"F all non-built, non-water",Bulingtar,65,161904,1.7140960693359375
+2021,"F all non-built, non-water",Bungdikali,0,101263,
+2021,"F all non-built, non-water",Devchuli,854,124278,3.920930862426758
+2021,"F all non-built, non-water",Gaidakot,2413,169880,5.307182312011719
+2021,"F all non-built, non-water",Hupsekot,292,210216,4.163097381591797
+2021,"F all non-built, non-water",Kawasoti,1408,117819,2.054983139038086
+2021,"F all non-built, non-water",Madhyabindu,509,256546,3.039163589477539
+2021,"G rural ring 1-5 km, vegetated",District,6089,950553,5.193267822265625
+2021,"G rural ring 1-5 km, vegetated",Binayee Tribeni,548,237397,3.4131813049316406
+2021,"G rural ring 1-5 km, vegetated",Bulingtar,65,116332,1.5920600891113281
+2021,"G rural ring 1-5 km, vegetated",Bungdikali,0,50378,
+2021,"G rural ring 1-5 km, vegetated",Devchuli,854,70407,5.870616912841797
+2021,"G rural ring 1-5 km, vegetated",Gaidakot,2413,102740,6.883806228637695
+2021,"G rural ring 1-5 km, vegetated",Hupsekot,292,146544,4.633907318115234
+2021,"G rural ring 1-5 km, vegetated",Kawasoti,1408,44243,3.8235416412353516
+2021,"G rural ring 1-5 km, vegetated",Madhyabindu,509,182512,3.921192169189453
+2021,"H rural ring 2-5 km, non-built non-water",District,6089,589702,5.519987106323242
+2021,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,548,157285,3.7173900604248047
+2021,"H rural ring 2-5 km, non-built non-water",Bulingtar,65,79560,1.746389389038086
+2021,"H rural ring 2-5 km, non-built non-water",Bungdikali,0,42321,
+2021,"H rural ring 2-5 km, non-built non-water",Devchuli,854,41176,6.376781463623047
+2021,"H rural ring 2-5 km, non-built non-water",Gaidakot,2413,58308,7.249469757080078
+2021,"H rural ring 2-5 km, non-built non-water",Hupsekot,292,84498,4.8162841796875
+2021,"H rural ring 2-5 km, non-built non-water",Kawasoti,1408,12539,3.7704124450683594
+2021,"H rural ring 2-5 km, non-built non-water",Madhyabindu,509,114015,4.3777313232421875
+2021,WC tree+grass (baseline),District,28744,1168106,4.617988586425781
+2021,WC cropland,District,28744,221399,0.37226104736328125
+2021,"WC all non-built, non-water",District,28744,1432778,3.835134506225586
+2022,A forest (baseline),District,6055,984865,6.224643707275391
+2022,A forest (baseline),Binayee Tribeni,458,239238,4.844326019287109
+2022,A forest (baseline),Bulingtar,72,124463,3.110137939453125
+2022,A forest (baseline),Bungdikali,0,79530,
+2022,A forest (baseline),Devchuli,803,73286,6.432962417602539
+2022,A forest (baseline),Gaidakot,2422,120623,6.295331954956055
+2022,A forest (baseline),Hupsekot,300,149582,5.581855773925781
+2022,A forest (baseline),Kawasoti,1544,37794,5.620546340942383
+2022,A forest (baseline),Madhyabindu,456,160349,5.121601104736328
+2022,B forest+other wooded land,District,6055,993727,6.216381072998047
+2022,B forest+other wooded land,Binayee Tribeni,458,240231,4.837421417236328
+2022,B forest+other wooded land,Bulingtar,72,125797,3.0888919830322266
+2022,B forest+other wooded land,Bungdikali,0,80602,
+2022,B forest+other wooded land,Devchuli,803,74143,6.412443161010742
+2022,B forest+other wooded land,Gaidakot,2422,121093,6.290796279907227
+2022,B forest+other wooded land,Hupsekot,300,151744,5.584005355834961
+2022,B forest+other wooded land,Kawasoti,1544,38645,5.593873977661133
+2022,B forest+other wooded land,Madhyabindu,456,161472,5.120582580566406
+2022,C forest+wooded+grassland,District,6055,1020505,6.100419998168945
+2022,C forest+wooded+grassland,Binayee Tribeni,458,246517,4.747249603271484
+2022,C forest+wooded+grassland,Bulingtar,72,127370,3.052318572998047
+2022,C forest+wooded+grassland,Bungdikali,0,81073,
+2022,C forest+wooded+grassland,Devchuli,803,74626,6.385318756103516
+2022,C forest+wooded+grassland,Gaidakot,2422,124177,6.210727691650391
+2022,C forest+wooded+grassland,Hupsekot,300,155739,5.481868743896484
+2022,C forest+wooded+grassland,Kawasoti,1544,42150,5.270299911499023
+2022,C forest+wooded+grassland,Madhyabindu,456,168853,4.907957077026367
+2022,D cropland,District,6055,424934,2.2767257690429688
+2022,D cropland,Binayee Tribeni,458,63312,0.9646148681640625
+2022,D cropland,Bulingtar,72,34564,-0.3191261291503906
+2022,D cropland,Bungdikali,0,20112,
+2022,D cropland,Devchuli,803,49721,1.4196205139160156
+2022,D cropland,Gaidakot,2422,43734,1.5745697021484375
+2022,D cropland,Hupsekot,300,53804,2.9948158264160156
+2022,D cropland,Kawasoti,1544,76379,2.2803497314453125
+2022,D cropland,Madhyabindu,456,83308,1.5684127807617188
+2022,"E all vegetated (4,7,10,11)",District,6055,1445439,4.976320266723633
+2022,"E all vegetated (4,7,10,11)",Binayee Tribeni,458,309829,3.9742870330810547
+2022,"E all vegetated (4,7,10,11)",Bulingtar,72,161934,2.332700729370117
+2022,"E all vegetated (4,7,10,11)",Bungdikali,0,101185,
+2022,"E all vegetated (4,7,10,11)",Devchuli,803,124347,4.399749755859375
+2022,"E all vegetated (4,7,10,11)",Gaidakot,2422,167911,5.003196716308594
+2022,"E all vegetated (4,7,10,11)",Hupsekot,300,209543,4.843271255493164
+2022,"E all vegetated (4,7,10,11)",Kawasoti,1544,118529,3.3436050415039062
+2022,"E all vegetated (4,7,10,11)",Madhyabindu,456,252161,3.8046493530273438
+2022,"F all non-built, non-water",District,6055,1461727,4.913738250732422
+2022,"F all non-built, non-water",Binayee Tribeni,458,317024,3.869842529296875
+2022,"F all non-built, non-water",Bulingtar,72,162317,2.3215675354003906
+2022,"F all non-built, non-water",Bungdikali,0,101421,
+2022,"F all non-built, non-water",Devchuli,803,124439,4.396209716796875
+2022,"F all non-built, non-water",Gaidakot,2422,170173,4.9238433837890625
+2022,"F all non-built, non-water",Hupsekot,300,210288,4.825443267822266
+2022,"F all non-built, non-water",Kawasoti,1544,118703,3.340240478515625
+2022,"F all non-built, non-water",Madhyabindu,456,257362,3.6822357177734375
+2022,"G rural ring 1-5 km, vegetated",District,6055,992063,5.740842819213867
+2022,"G rural ring 1-5 km, vegetated",Binayee Tribeni,458,241356,4.439117431640625
+2022,"G rural ring 1-5 km, vegetated",Bulingtar,72,114755,2.3045578002929688
+2022,"G rural ring 1-5 km, vegetated",Bungdikali,0,88800,
+2022,"G rural ring 1-5 km, vegetated",Devchuli,803,71329,6.125936508178711
+2022,"G rural ring 1-5 km, vegetated",Gaidakot,2422,104898,6.316165924072266
+2022,"G rural ring 1-5 km, vegetated",Hupsekot,300,147092,5.30877685546875
+2022,"G rural ring 1-5 km, vegetated",Kawasoti,1544,39651,4.874504089355469
+2022,"G rural ring 1-5 km, vegetated",Madhyabindu,456,184182,4.477630615234375
+2022,"H rural ring 2-5 km, non-built non-water",District,6055,636653,6.078699111938477
+2022,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,458,171727,4.760370254516602
+2022,"H rural ring 2-5 km, non-built non-water",Bulingtar,72,76032,2.6278953552246094
+2022,"H rural ring 2-5 km, non-built non-water",Bungdikali,0,76086,
+2022,"H rural ring 2-5 km, non-built non-water",Devchuli,803,39545,6.400335311889648
+2022,"H rural ring 2-5 km, non-built non-water",Gaidakot,2422,66417,6.3713226318359375
+2022,"H rural ring 2-5 km, non-built non-water",Hupsekot,300,86258,5.627964019775391
+2022,"H rural ring 2-5 km, non-built non-water",Kawasoti,1544,7728,5.781560897827148
+2022,"H rural ring 2-5 km, non-built non-water",Madhyabindu,456,112860,4.827333450317383
+2022,WC tree+grass (baseline),District,28744,1168106,4.776142120361328
+2022,WC cropland,District,28744,221399,0.8035316467285156
+2022,"WC all non-built, non-water",District,28744,1432778,4.035009384155273
+2023,A forest (baseline),District,6055,984865,7.254299163818359
+2023,A forest (baseline),Binayee Tribeni,458,239238,5.268341064453125
+2023,A forest (baseline),Bulingtar,72,124463,2.7259178161621094
+2023,A forest (baseline),Bungdikali,0,79530,
+2023,A forest (baseline),Devchuli,803,73286,9.037633895874023
+2023,A forest (baseline),Gaidakot,2422,120623,7.3663177490234375
+2023,A forest (baseline),Hupsekot,300,149582,6.655158996582031
+2023,A forest (baseline),Kawasoti,1544,37794,5.648647308349609
+2023,A forest (baseline),Madhyabindu,456,160349,5.203483581542969
+2023,B forest+other wooded land,District,6055,993727,7.239072799682617
+2023,B forest+other wooded land,Binayee Tribeni,458,240231,5.260881423950195
+2023,B forest+other wooded land,Bulingtar,72,125797,2.69140625
+2023,B forest+other wooded land,Bungdikali,0,80602,
+2023,B forest+other wooded land,Devchuli,803,74143,9.005409240722656
+2023,B forest+other wooded land,Gaidakot,2422,121093,7.35902214050293
+2023,B forest+other wooded land,Hupsekot,300,151744,6.648658752441406
+2023,B forest+other wooded land,Kawasoti,1544,38645,5.607748031616211
+2023,B forest+other wooded land,Madhyabindu,456,161472,5.199012756347656
+2023,C forest+wooded+grassland,District,6055,1020505,7.110437393188477
+2023,C forest+wooded+grassland,Binayee Tribeni,458,246517,5.168666839599609
+2023,C forest+wooded+grassland,Bulingtar,72,127370,2.6469955444335938
+2023,C forest+wooded+grassland,Bungdikali,0,81073,
+2023,C forest+wooded+grassland,Devchuli,803,74626,8.962949752807617
+2023,C forest+wooded+grassland,Gaidakot,2422,124177,7.27549934387207
+2023,C forest+wooded+grassland,Hupsekot,300,155739,6.527240753173828
+2023,C forest+wooded+grassland,Kawasoti,1544,42150,5.22993278503418
+2023,C forest+wooded+grassland,Madhyabindu,456,168853,4.979772567749023
+2023,D cropland,District,6055,424934,1.9368133544921875
+2023,D cropland,Binayee Tribeni,458,63312,0.34107208251953125
+2023,D cropland,Bulingtar,72,34564,-2.406881332397461
+2023,D cropland,Bungdikali,0,20112,
+2023,D cropland,Devchuli,803,49721,1.1608619689941406
+2023,D cropland,Gaidakot,2422,43734,1.2258529663085938
+2023,D cropland,Hupsekot,300,53804,3.0708656311035156
+2023,D cropland,Kawasoti,1544,76379,1.3079795837402344
+2023,D cropland,Madhyabindu,456,83308,0.998291015625
+2023,"E all vegetated (4,7,10,11)",District,6055,1445439,5.589481353759766
+2023,"E all vegetated (4,7,10,11)",Binayee Tribeni,458,309829,4.182170867919922
+2023,"E all vegetated (4,7,10,11)",Bulingtar,72,161934,1.5682697296142578
+2023,"E all vegetated (4,7,10,11)",Bungdikali,0,101185,
+2023,"E all vegetated (4,7,10,11)",Devchuli,803,124347,5.843233108520508
+2023,"E all vegetated (4,7,10,11)",Gaidakot,2422,167911,5.699811935424805
+2023,"E all vegetated (4,7,10,11)",Hupsekot,300,209543,5.6397552490234375
+2023,"E all vegetated (4,7,10,11)",Kawasoti,1544,118529,2.7026634216308594
+2023,"E all vegetated (4,7,10,11)",Madhyabindu,456,252161,3.664386749267578
+2023,"F all non-built, non-water",District,6055,1461727,5.526519775390625
+2023,"F all non-built, non-water",Binayee Tribeni,458,317024,4.073995590209961
+2023,"F all non-built, non-water",Bulingtar,72,162317,1.5550518035888672
+2023,"F all non-built, non-water",Bungdikali,0,101421,
+2023,"F all non-built, non-water",Devchuli,803,124439,5.838386535644531
+2023,"F all non-built, non-water",Gaidakot,2422,170173,5.622112274169922
+2023,"F all non-built, non-water",Hupsekot,300,210288,5.61882209777832
+2023,"F all non-built, non-water",Kawasoti,1544,118703,2.6989173889160156
+2023,"F all non-built, non-water",Madhyabindu,456,257362,3.5442543029785156
+2023,"G rural ring 1-5 km, vegetated",District,6055,992063,6.603908538818359
+2023,"G rural ring 1-5 km, vegetated",Binayee Tribeni,458,241356,4.780874252319336
+2023,"G rural ring 1-5 km, vegetated",Bulingtar,72,114755,1.4614505767822266
+2023,"G rural ring 1-5 km, vegetated",Bungdikali,0,88800,
+2023,"G rural ring 1-5 km, vegetated",Devchuli,803,71329,8.55836296081543
+2023,"G rural ring 1-5 km, vegetated",Gaidakot,2422,104898,7.425289154052734
+2023,"G rural ring 1-5 km, vegetated",Hupsekot,300,147092,6.203386306762695
+2023,"G rural ring 1-5 km, vegetated",Kawasoti,1544,39651,4.613903045654297
+2023,"G rural ring 1-5 km, vegetated",Madhyabindu,456,184182,4.459306716918945
+2023,"H rural ring 2-5 km, non-built non-water",District,6055,636653,7.085330963134766
+2023,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,458,171727,5.26991081237793
+2023,"H rural ring 2-5 km, non-built non-water",Bulingtar,72,76032,1.7096500396728516
+2023,"H rural ring 2-5 km, non-built non-water",Bungdikali,0,76086,
+2023,"H rural ring 2-5 km, non-built non-water",Devchuli,803,39545,9.32889175415039
+2023,"H rural ring 2-5 km, non-built non-water",Gaidakot,2422,66417,7.7621612548828125
+2023,"H rural ring 2-5 km, non-built non-water",Hupsekot,300,86258,6.592533111572266
+2023,"H rural ring 2-5 km, non-built non-water",Kawasoti,1544,7728,5.360162734985352
+2023,"H rural ring 2-5 km, non-built non-water",Madhyabindu,456,112860,4.87200927734375
+2023,WC tree+grass (baseline),District,28744,1168106,5.88978385925293
+2023,WC cropland,District,28744,221399,0.6231536865234375
+2023,"WC all non-built, non-water",District,28744,1432778,4.923870086669922
+2024,A forest (baseline),District,6055,984865,5.677757263183594
+2024,A forest (baseline),Binayee Tribeni,458,239238,4.482248306274414
+2024,A forest (baseline),Bulingtar,72,124463,3.7991104125976562
+2024,A forest (baseline),Bungdikali,0,79530,
+2024,A forest (baseline),Devchuli,803,73286,7.101188659667969
+2024,A forest (baseline),Gaidakot,2422,120623,6.528656005859375
+2024,A forest (baseline),Hupsekot,300,149582,4.550300598144531
+2024,A forest (baseline),Kawasoti,1544,37794,4.778409957885742
+2024,A forest (baseline),Madhyabindu,456,160349,3.6163387298583984
+2024,B forest+other wooded land,District,6055,993727,5.667078018188477
+2024,B forest+other wooded land,Binayee Tribeni,458,240231,4.474477767944336
+2024,B forest+other wooded land,Bulingtar,72,125797,3.7721691131591797
+2024,B forest+other wooded land,Bungdikali,0,80602,
+2024,B forest+other wooded land,Devchuli,803,74143,7.070579528808594
+2024,B forest+other wooded land,Gaidakot,2422,121093,6.522565841674805
+2024,B forest+other wooded land,Hupsekot,300,151744,4.55523681640625
+2024,B forest+other wooded land,Kawasoti,1544,38645,4.743017196655273
+2024,B forest+other wooded land,Madhyabindu,456,161472,3.6128311157226562
+2024,C forest+wooded+grassland,District,6055,1020497,5.559642791748047
+2024,C forest+wooded+grassland,Binayee Tribeni,458,246517,4.398801803588867
+2024,C forest+wooded+grassland,Bulingtar,72,127362,3.7390060424804688
+2024,C forest+wooded+grassland,Bungdikali,0,81073,
+2024,C forest+wooded+grassland,Devchuli,803,74626,7.0396575927734375
+2024,C forest+wooded+grassland,Gaidakot,2422,124177,6.442636489868164
+2024,C forest+wooded+grassland,Hupsekot,300,155739,4.480195999145508
+2024,C forest+wooded+grassland,Kawasoti,1544,42150,4.421489715576172
+2024,C forest+wooded+grassland,Madhyabindu,456,168853,3.4370155334472656
+2024,D cropland,District,6055,424934,1.0571174621582031
+2024,D cropland,Binayee Tribeni,458,63312,-0.6663055419921875
+2024,D cropland,Bulingtar,72,34564,-0.6833248138427734
+2024,D cropland,Bungdikali,0,20112,
+2024,D cropland,Devchuli,803,49721,0.703216552734375
+2024,D cropland,Gaidakot,2422,43734,1.4107742309570312
+2024,D cropland,Hupsekot,300,53804,1.7061271667480469
+2024,D cropland,Kawasoti,1544,76379,0.8136138916015625
+2024,D cropland,Madhyabindu,456,83308,-0.12932205200195312
+2024,"E all vegetated (4,7,10,11)",District,6055,1445431,4.235969543457031
+2024,"E all vegetated (4,7,10,11)",Binayee Tribeni,458,309829,3.36376953125
+2024,"E all vegetated (4,7,10,11)",Bulingtar,72,161926,2.795034408569336
+2024,"E all vegetated (4,7,10,11)",Bungdikali,0,101185,
+2024,"E all vegetated (4,7,10,11)",Devchuli,803,124347,4.505990982055664
+2024,"E all vegetated (4,7,10,11)",Gaidakot,2422,167911,5.132040023803711
+2024,"E all vegetated (4,7,10,11)",Hupsekot,300,209543,3.767904281616211
+2024,"E all vegetated (4,7,10,11)",Kawasoti,1544,118529,2.096607208251953
+2024,"E all vegetated (4,7,10,11)",Madhyabindu,456,252161,2.2587814331054688
+2024,"F all non-built, non-water",District,6055,1461719,4.181682586669922
+2024,"F all non-built, non-water",Binayee Tribeni,458,317024,3.277660369873047
+2024,"F all non-built, non-water",Bulingtar,72,162309,2.786191940307617
+2024,"F all non-built, non-water",Bungdikali,0,101421,
+2024,"F all non-built, non-water",Devchuli,803,124439,4.5025787353515625
+2024,"F all non-built, non-water",Gaidakot,2422,170173,5.054323196411133
+2024,"F all non-built, non-water",Hupsekot,300,210288,3.754812240600586
+2024,"F all non-built, non-water",Kawasoti,1544,118703,2.0925636291503906
+2024,"F all non-built, non-water",Madhyabindu,456,257362,2.1700363159179688
+2024,"G rural ring 1-5 km, vegetated",District,6055,992055,5.077569961547852
+2024,"G rural ring 1-5 km, vegetated",Binayee Tribeni,458,241356,3.9933013916015625
+2024,"G rural ring 1-5 km, vegetated",Bulingtar,72,114747,2.824155807495117
+2024,"G rural ring 1-5 km, vegetated",Bungdikali,0,88800,
+2024,"G rural ring 1-5 km, vegetated",Devchuli,803,71329,6.669078826904297
+2024,"G rural ring 1-5 km, vegetated",Gaidakot,2422,104898,6.573713302612305
+2024,"G rural ring 1-5 km, vegetated",Hupsekot,300,147092,4.134426116943359
+2024,"G rural ring 1-5 km, vegetated",Kawasoti,1544,39651,3.9120941162109375
+2024,"G rural ring 1-5 km, vegetated",Madhyabindu,456,184182,2.9447593688964844
+2024,"H rural ring 2-5 km, non-built non-water",District,6055,636653,5.509191513061523
+2024,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,458,171727,4.483421325683594
+2024,"H rural ring 2-5 km, non-built non-water",Bulingtar,72,76032,3.104248046875
+2024,"H rural ring 2-5 km, non-built non-water",Bungdikali,0,76086,
+2024,"H rural ring 2-5 km, non-built non-water",Devchuli,803,39545,7.271524429321289
+2024,"H rural ring 2-5 km, non-built non-water",Gaidakot,2422,66417,6.914211273193359
+2024,"H rural ring 2-5 km, non-built non-water",Hupsekot,300,86258,4.190431594848633
+2024,"H rural ring 2-5 km, non-built non-water",Kawasoti,1544,7728,4.307756423950195
+2024,"H rural ring 2-5 km, non-built non-water",Madhyabindu,456,112860,3.3880538940429688
+2024,WC tree+grass (baseline),District,28744,1168106,4.527738571166992
+2024,WC cropland,District,28744,221399,-0.12905120849609375
+2024,"WC all non-built, non-water",District,28744,1432778,3.6735000610351562
+2025,A forest (baseline),District,6055,984865,7.183858871459961
+2025,A forest (baseline),Binayee Tribeni,458,239238,5.263034820556641
+2025,A forest (baseline),Bulingtar,72,124463,3.350139617919922
+2025,A forest (baseline),Bungdikali,0,79530,
+2025,A forest (baseline),Devchuli,803,73286,7.107227325439453
+2025,A forest (baseline),Gaidakot,2422,120623,7.5544586181640625
+2025,A forest (baseline),Hupsekot,300,149582,6.192718505859375
+2025,A forest (baseline),Kawasoti,1544,37794,6.500959396362305
+2025,A forest (baseline),Madhyabindu,456,160349,4.725774765014648
+2025,B forest+other wooded land,District,6055,993727,7.167497634887695
+2025,B forest+other wooded land,Binayee Tribeni,458,240231,5.253488540649414
+2025,B forest+other wooded land,Bulingtar,72,125797,3.3197383880615234
+2025,B forest+other wooded land,Bungdikali,0,80602,
+2025,B forest+other wooded land,Devchuli,803,74143,7.075168609619141
+2025,B forest+other wooded land,Gaidakot,2422,121093,7.544689178466797
+2025,B forest+other wooded land,Hupsekot,300,151744,6.188594818115234
+2025,B forest+other wooded land,Kawasoti,1544,38645,6.44940185546875
+2025,B forest+other wooded land,Madhyabindu,456,161472,4.716846466064453
+2025,C forest+wooded+grassland,District,6055,1020505,7.0357513427734375
+2025,C forest+wooded+grassland,Binayee Tribeni,458,246517,5.158050537109375
+2025,C forest+wooded+grassland,Bulingtar,72,127370,3.2672901153564453
+2025,C forest+wooded+grassland,Bungdikali,0,81073,
+2025,C forest+wooded+grassland,Devchuli,803,74626,7.047708511352539
+2025,C forest+wooded+grassland,Gaidakot,2422,124177,7.461248397827148
+2025,C forest+wooded+grassland,Hupsekot,300,155739,6.075477600097656
+2025,C forest+wooded+grassland,Kawasoti,1544,42150,6.0310516357421875
+2025,C forest+wooded+grassland,Madhyabindu,456,168853,4.455345153808594
+2025,D cropland,District,6055,424934,1.7473258972167969
+2025,D cropland,Binayee Tribeni,458,63312,-0.6282997131347656
+2025,D cropland,Bulingtar,72,34564,-1.1982917785644531
+2025,D cropland,Bungdikali,0,20112,
+2025,D cropland,Devchuli,803,49721,0.7963905334472656
+2025,D cropland,Gaidakot,2422,43734,1.5841941833496094
+2025,D cropland,Hupsekot,300,53804,2.1866188049316406
+2025,D cropland,Kawasoti,1544,76379,1.8867912292480469
+2025,D cropland,Madhyabindu,456,83308,-0.5107307434082031
+2025,"E all vegetated (4,7,10,11)",District,6055,1445439,5.481044769287109
+2025,"E all vegetated (4,7,10,11)",Binayee Tribeni,458,309829,3.9756393432617188
+2025,"E all vegetated (4,7,10,11)",Bulingtar,72,161934,2.3141307830810547
+2025,"E all vegetated (4,7,10,11)",Bungdikali,0,101185,
+2025,"E all vegetated (4,7,10,11)",Devchuli,803,124347,4.548076629638672
+2025,"E all vegetated (4,7,10,11)",Gaidakot,2422,167911,5.930511474609375
+2025,"E all vegetated (4,7,10,11)",Hupsekot,300,209543,5.076942443847656
+2025,"E all vegetated (4,7,10,11)",Kawasoti,1544,118529,3.3605270385742188
+2025,"E all vegetated (4,7,10,11)",Madhyabindu,456,252161,2.8146705627441406
+2025,"F all non-built, non-water",District,6055,1461727,5.418487548828125
+2025,"F all non-built, non-water",Binayee Tribeni,458,317024,3.867462158203125
+2025,"F all non-built, non-water",Bulingtar,72,162317,2.2988853454589844
+2025,"F all non-built, non-water",Bungdikali,0,101421,
+2025,"F all non-built, non-water",Devchuli,803,124439,4.544040679931641
+2025,"F all non-built, non-water",Gaidakot,2422,170173,5.867931365966797
+2025,"F all non-built, non-water",Hupsekot,300,210288,5.054309844970703
+2025,"F all non-built, non-water",Kawasoti,1544,118703,3.3554954528808594
+2025,"F all non-built, non-water",Madhyabindu,456,257362,2.683063507080078
+2025,"G rural ring 1-5 km, vegetated",District,6055,992063,6.46449089050293
+2025,"G rural ring 1-5 km, vegetated",Binayee Tribeni,458,241356,4.674285888671875
+2025,"G rural ring 1-5 km, vegetated",Bulingtar,72,114755,2.2008399963378906
+2025,"G rural ring 1-5 km, vegetated",Bungdikali,0,88800,
+2025,"G rural ring 1-5 km, vegetated",Devchuli,803,71329,6.745866775512695
+2025,"G rural ring 1-5 km, vegetated",Gaidakot,2422,104898,7.56108283996582
+2025,"G rural ring 1-5 km, vegetated",Hupsekot,300,147092,5.645902633666992
+2025,"G rural ring 1-5 km, vegetated",Kawasoti,1544,39651,5.3497467041015625
+2025,"G rural ring 1-5 km, vegetated",Madhyabindu,456,184182,3.647113800048828
+2025,"H rural ring 2-5 km, non-built non-water",District,6055,636653,6.842439651489258
+2025,"H rural ring 2-5 km, non-built non-water",Binayee Tribeni,458,171727,5.133201599121094
+2025,"H rural ring 2-5 km, non-built non-water",Bulingtar,72,76032,2.5223522186279297
+2025,"H rural ring 2-5 km, non-built non-water",Bungdikali,0,76086,
+2025,"H rural ring 2-5 km, non-built non-water",Devchuli,803,39545,7.231639862060547
+2025,"H rural ring 2-5 km, non-built non-water",Gaidakot,2422,66417,7.608575820922852
+2025,"H rural ring 2-5 km, non-built non-water",Hupsekot,300,86258,5.861667633056641
+2025,"H rural ring 2-5 km, non-built non-water",Kawasoti,1544,7728,5.455791473388672
+2025,"H rural ring 2-5 km, non-built non-water",Madhyabindu,456,112860,3.9561080932617188
+2025,WC tree+grass (baseline),District,28744,1168106,5.739694595336914
+2025,WC cropland,District,28744,221399,0.3296623229980469
+2025,"WC all non-built, non-water",District,28744,1432778,4.749916076660156
