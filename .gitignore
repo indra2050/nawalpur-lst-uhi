@@ -1,0 +1,8 @@
+# machine-specific and generated files
+notebook/local_config.py
+local_config.py
+data/
+python_outputs/
+*.parquet
+.ipynb_checkpoints/
+results/tmp/
